@@ -1,0 +1,20 @@
+[
+  {"v": "1.5.0", "date": "2026-12-08", "security": false,
+   "cs": "Aktualizace firmware stahovaná přes HTTP po částech a šifrovaná pro konkrétní zařízení.",
+   "en": "Firmware updates downloaded over HTTP in ranges and encrypted for the specific device."},
+  {"v": "1.4.0", "date": "2026-12-08", "security": false,
+   "cs": "Ovladač modemů Quectel BG95/BG77, čas platformy udržovaný přes hodiny modemu, kategorie zpětné vazby.",
+   "en": "Quectel BG95/BG77 modem driver, platform time kept over the modem clock, feedback categories."},
+  {"v": "1.3.0", "date": "2026-12-08", "security": false,
+   "cs": "Záznam (log) zařízení odesílaný do portálu.",
+   "en": "Device log sent to the portal."},
+  {"v": "1.2.0", "date": "2026-12-07", "security": false,
+   "cs": "Aktualizace firmware vlastních zařízení z portálu (OTA).",
+   "en": "Firmware updates of your own devices from the portal (OTA)."},
+  {"v": "1.1.0", "date": "2026-12-07", "security": false,
+   "cs": "Nastavení zařízení z portálu a čas platformy v potvrzeních.",
+   "en": "Device settings from the portal and platform time in acknowledgements."},
+  {"v": "1.0.0", "date": "2026-12-06", "security": false,
+   "cs": "První vydání: report, šifrování a obsluha mobilního modemu (LTE-M, NB-IoT, PSM).",
+   "en": "First release: reports, encryption and cellular modem handling (LTE-M, NB-IoT, PSM)."}
+]
