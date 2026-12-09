@@ -21,6 +21,9 @@ The SDK library itself (Arduino, ESP-IDF, Zephyr, plain C) is downloaded from
 [oplelabs.cz/sdk.html](https://oplelabs.cz/sdk.html#stazeni) – free, also in products you sell,
 for use with the OpleLabs platform. Releases: [Atom feed](https://oplelabs.cz/sdk-feed.xml).
 
+**Install from a registry:** PlatformIO  ([PlatformIO Registry](https://registry.platformio.org/libraries/oplelabs/OpleLabsSDK)) ·
+ESP-IDF  ([ESP Component Registry](https://components.espressif.com/components/martinopletal/oplelabs-sdk)).
+
 **Česky:** příklady k OpleLabs SDK – vlastní zařízení s LTE-M / NB-IoT do portálu OpleLabs.
 Návody: [první data bez hardwaru](https://oplelabs.cz/docs/navod-prvni-data-bez-hardwaru-cs.html),
 [ESP32-S3 za 15 minut](https://oplelabs.cz/docs/navod-esp32-lte-m-nb-iot-cs.html),
