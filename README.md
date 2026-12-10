@@ -12,22 +12,22 @@ alerts, API and webhooks without a server of your own.
 | [c/basic_report.c](c/basic_report.c) | plain C: build and seal a report |
 | [node/send-report.mjs](node/send-report.mjs) | send a report from your computer, no hardware (Node.js 18+) |
 
-**Getting started:** [first data without hardware](https://oplelabs.cz/docs/navod-prvni-data-bez-hardwaru.html) ·
-[ESP32-S3 + LTE-M in 15 minutes](https://oplelabs.cz/docs/navod-esp32-lte-m-nb-iot.html) ·
-[MKR NB 1500 with PSM](https://oplelabs.cz/docs/navod-arduino-mkr-nb-1500-psm.html) ·
+**Getting started:** [first data without hardware](https://oplelabs.cz/docs/tutorial-first-data-without-hardware.html) ·
+[ESP32-S3 + LTE-M in 15 minutes](https://oplelabs.cz/docs/tutorial-esp32-lte-m-nb-iot.html) ·
+[MKR NB 1500 with PSM](https://oplelabs.cz/docs/tutorial-arduino-mkr-nb-1500-psm.html) ·
 [SDK documentation](https://oplelabs.cz/docs/sdk.html) · [protocol](https://oplelabs.cz/docs/protocol-v1.html)
 
 The SDK library itself (Arduino, ESP-IDF, Zephyr, plain C) is downloaded from
-[oplelabs.cz/sdk.html](https://oplelabs.cz/sdk.html#stazeni) – free, also in products you sell,
+[oplelabs.cz/sdk.html](https://oplelabs.cz/sdk.html#downloads) – free, also in products you sell,
 for use with the OpleLabs platform. Releases: [Atom feed](https://oplelabs.cz/sdk-feed.xml).
 
 **Install from a registry:** PlatformIO `lib_deps = oplelabs/OpleLabsSDK` ([PlatformIO Registry](https://registry.platformio.org/libraries/oplelabs/OpleLabsSDK)) ·
 ESP-IDF `idf.py add-dependency "martinopletal/oplelabs-sdk"` ([ESP Component Registry](https://components.espressif.com/components/martinopletal/oplelabs-sdk)).
 
 **Česky:** příklady k OpleLabs SDK – vlastní zařízení s LTE-M / NB-IoT do portálu OpleLabs.
-Návody: [první data bez hardwaru](https://oplelabs.cz/docs/navod-prvni-data-bez-hardwaru-cs.html),
-[ESP32-S3 za 15 minut](https://oplelabs.cz/docs/navod-esp32-lte-m-nb-iot-cs.html),
-[MKR NB 1500 s PSM](https://oplelabs.cz/docs/navod-arduino-mkr-nb-1500-psm-cs.html).
+Návody: [první data bez hardwaru](https://oplelabs.cz/docs/tutorial-first-data-without-hardware-cs.html),
+[ESP32-S3 za 15 minut](https://oplelabs.cz/docs/tutorial-esp32-lte-m-nb-iot-cs.html),
+[MKR NB 1500 s PSM](https://oplelabs.cz/docs/tutorial-arduino-mkr-nb-1500-psm-cs.html).
 
 Security issues: [oplelabs.cz/security.html](https://oplelabs.cz/security-en.html).
 Examples are licensed under MIT No Attribution ([LICENSE](LICENSE)) – copy them freely.
