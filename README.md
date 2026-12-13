@@ -1,6 +1,6 @@
 # OpleLabs SDK – examples
 
-Examples for the [OpleLabs SDK](https://oplelabs.cz/sdk.html) 1.5.0: send data from your own
+Examples for the [OpleLabs SDK](https://oplelabs.cz/sdk.html) 2.0.0: send data from your own
 LTE-M / NB-IoT device to the [OpleLabs IoT platform](https://oplelabs.cz) – dashboard, charts,
 alerts, API and webhooks without a server of your own.
 

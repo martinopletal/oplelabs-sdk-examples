@@ -1,4 +1,13 @@
 [
+  {"v": "2.0.0", "date": "2026-12-13", "security": true,
+   "cs": "Aktualizace firmwaru: platforma obraz komprimuje (rychlejší a levnější stahování), SDK ho rozbalí. Podpis je vázaný na typ zařízení, druh (aplikace / zavaděč) a verzi: platný obraz jiného zařízení nejde nainstalovat a starší verzi SDK vůbec nestáhne. Jedna ověřená konfigurace (ol_ota_init) místo volitelných kontrol; vlastní zápis i ověření podpisu (např. bezpečnostní čip) zůstávají na vás. Nekompatibilní změna: obrazy podepište v portálu znovu.",
+   "en": "Firmware updates: the platform compresses the image (faster, cheaper download), the SDK decompresses it. The signature binds device type, kind (application / bootloader) and version: a valid image of another device never installs and the SDK never downloads an older version. One validated configuration (ol_ota_init) instead of optional checks; your own writing and signature check (e.g. a secure element) stay pluggable. Breaking change: sign images again in the portal."},
+  {"v": "1.7.0", "date": "2026-12-11", "security": false,
+   "cs": "Poloha zařízení (třeba z GPS) a stav aktualizace firmwaru v portálu.",
+   "en": "Device position (e.g. from GPS) and firmware update stage in the portal."},
+  {"v": "1.6.0", "date": "2026-12-11", "security": false,
+   "cs": "Žádost o nastavení a aktualizace bez posílání dat (například hned po startu zařízení).",
+   "en": "Request for settings and updates without sending data (e.g. right after the device starts)."},
   {"v": "1.5.0", "date": "2026-12-08", "security": false,
    "cs": "Aktualizace firmware stahovaná přes HTTP po částech a šifrovaná pro konkrétní zařízení.",
    "en": "Firmware updates downloaded over HTTP in ranges and encrypted for the specific device."},
