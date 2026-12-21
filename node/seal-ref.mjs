@@ -105,6 +105,9 @@ function vectors() {
   const up = sealUplink(key, did, ts, rnd, report);
   const ack = '{"a":1}';
   const down = sealDownlink(key, ts, 0x9abcdef0, ack);
+  // A reply with platform time and a command from the portal (protocol 6.6).
+  const cmd = '{"a":1,"t":1796000300,"cmd":{"i":1796000123,"n":"tare","p":{"g":500}}}';
+  const downCmd = sealDownlink(key, ts, 0x0badcafe, cmd);
   return {
     protocol: "OpleLabs device protocol v1 (docs/platform/protocol-v1.md)",
     deviceKeyHex: key.toString("hex"),
@@ -120,6 +123,12 @@ function vectors() {
       plaintextJson: ack,
       packetKeyHex: packetKey(key, "D", ts, 0x9abcdef0).toString("hex"),
       datagram: down,
+    },
+    downlinkCommand: {
+      reportTs: ts, rnd: 0x0badcafe,
+      plaintextJson: cmd,
+      packetKeyHex: packetKey(key, "D", ts, 0x0badcafe).toString("hex"),
+      datagram: downCmd,
     },
   };
 }
@@ -137,6 +146,7 @@ function check() {
   const o = openUplink(dk, Buffer.from(v.uplink.datagramHex, "hex"));
   if (o.json !== v.uplink.plaintextJson) throw new Error("uplink round trip");
   if (openDownlink(dk, v.downlink.reportTs, v.downlink.datagram) !== v.downlink.plaintextJson) throw new Error("downlink round trip");
+  if (openDownlink(dk, v.downlinkCommand.reportTs, v.downlinkCommand.datagram) !== v.downlinkCommand.plaintextJson) throw new Error("command downlink round trip");
   // 3) Tamper -> rejected.
   const bad = Buffer.from(v.uplink.datagramHex, "hex"); bad[20] ^= 1;
   let rejected = false; try { openUplink(dk, bad); } catch { rejected = true; }
