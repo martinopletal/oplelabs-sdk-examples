@@ -6,15 +6,16 @@ alerts, API and webhooks without a server of your own.
 
 | Folder | What |
 |---|---|
-| [arduino/LilyGoSim7080](arduino/LilyGoSim7080) | LilyGO T-SIM7080G-S3 (ESP32-S3 + SIM7080G): report every 15 min, PSM, remote firmware update |
-| [arduino/MkrNb1500](arduino/MkrNb1500) | Arduino MKR NB 1500 (SARA-R410M): report every 15 min with PSM |
+| [arduino/Esp32Sim7080](arduino/Esp32Sim7080) | ESP32-S3 with a SIM7080G modem: report every 15 min, PSM, remote firmware update |
+| [arduino/SamdSaraR4](arduino/SamdSaraR4) | Arduino SAMD21 with a SARA-R4 modem: report every 15 min with PSM |
+| [arduino/PowerSaving](arduino/PowerSaving) | battery device: deep sleep of the ESP32, reports on the modem's own wake-ups |
 | [arduino/SealToSerial](arduino/SealToSerial) | build and seal a report, print it (no network) |
 | [c/basic_report.c](c/basic_report.c) | plain C: build and seal a report |
 | [node/send-report.mjs](node/send-report.mjs) | send a report from your computer, no hardware (Node.js 18+) |
 
 **Getting started:** [first data without hardware](https://oplelabs.cz/docs/tutorial-first-data-without-hardware.html) ·
 [ESP32-S3 + LTE-M in 15 minutes](https://oplelabs.cz/docs/tutorial-esp32-lte-m-nb-iot.html) ·
-[MKR NB 1500 with PSM](https://oplelabs.cz/docs/tutorial-arduino-mkr-nb-1500-psm.html) ·
+[Arduino SAMD21 with PSM](https://oplelabs.cz/docs/tutorial-arduino-mkr-nb-1500-psm.html) ·
 [SDK documentation](https://oplelabs.cz/docs/sdk.html) · [protocol](https://oplelabs.cz/docs/protocol-v1.html)
 
 The SDK library itself (Arduino, ESP-IDF, Zephyr, plain C) is downloaded from
@@ -27,7 +28,7 @@ ESP-IDF `idf.py add-dependency "martinopletal/oplelabs-sdk"` ([ESP Component Reg
 **Česky:** příklady k OpleLabs SDK – vlastní zařízení s LTE-M / NB-IoT do portálu OpleLabs.
 Návody: [první data bez hardwaru](https://oplelabs.cz/docs/tutorial-first-data-without-hardware-cs.html),
 [ESP32-S3 za 15 minut](https://oplelabs.cz/docs/tutorial-esp32-lte-m-nb-iot-cs.html),
-[MKR NB 1500 s PSM](https://oplelabs.cz/docs/tutorial-arduino-mkr-nb-1500-psm-cs.html).
+[Arduino SAMD21 s PSM](https://oplelabs.cz/docs/tutorial-arduino-mkr-nb-1500-psm-cs.html).
 
 Security issues: [oplelabs.cz/security.html](https://oplelabs.cz/security-en.html).
 Examples are licensed under MIT No Attribution ([LICENSE](LICENSE)) – copy them freely.

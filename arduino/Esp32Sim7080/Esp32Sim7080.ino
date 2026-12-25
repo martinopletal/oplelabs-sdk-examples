@@ -1,7 +1,7 @@
 /*
- * OpleLabs SDK - LilyGO T-SIM7080G-S3: a report every 15 minutes over LTE-M / NB-IoT.
+ * OpleLabs SDK - example for an ESP32-S3 with a SIM7080G modem: a report every 15 minutes over LTE-M / NB-IoT.
  * The SDK runs the modem (power, network, APN, power saving, time); you measure.
- * Board: "ESP32S3 Dev Module". MIT No Attribution - copy freely.
+ * Set the pins below to match your board. Board: "ESP32S3 Dev Module". MIT No Attribution - copy freely.
  */
 #include <OpleLabsSDK.h>
 #include <OpleLabsOtaEsp32.h>          // firmware updates from the portal
@@ -14,6 +14,7 @@ const char *FW_TARGET = "my-device-v1";   // your device type: the portal signs 
 const char *FW_VERSION = "1.0.0";        // the version you upload in the portal
 static const uint8_t FW_PUBLIC_KEY[64] = {0};   // portal: Profiles -> Firmware: paste your key here
 
+// your board's pins: modem power key, UART, supply switch (remove POWER_FULL if it has none)
 const int MODEM_PWRKEY = 46, MODEM_RX = 5, MODEM_TX = 4, POWER_FULL = 42;
 
 OpleLabsModem modem(Serial1, MODEM_PWRKEY, ol_modem_sim7080);

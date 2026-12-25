@@ -1,7 +1,8 @@
 /*
- * OpleLabs SDK - Arduino MKR NB 1500: a report every 15 minutes over LTE-M / NB-IoT.
- * The SDK runs the SARA-R410M modem (power, network, APN, power saving, time); you
- * measure. No MKRNB library needed. MIT No Attribution - copy freely.
+ * OpleLabs SDK - example for an Arduino SAMD21 with a SARA-R4 modem: a report every 15 minutes over LTE-M / NB-IoT.
+ * The SDK runs the modem (power, network, APN, power saving, time); you measure, no other
+ * modem library needed. SerialSARA and SARA_* come from the board's core: set your own
+ * UART and pins if it has none. MIT No Attribution - copy freely.
  */
 #include <OpleLabsSDK.h>
 

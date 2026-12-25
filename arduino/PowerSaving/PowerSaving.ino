@@ -5,7 +5,8 @@
  *  - the ESP32 deep sleeps between reports (~10 uA), setup() runs again after it;
  *  - with the modem's wake signal wired (MODEM_RI) and "Report mode: by network" in the
  *    portal, reports ride on the modem's own network updates: no extra radio wake.
- * Pins below: LilyGO T-SIM7080G-S3 (board "ESP32S3 Dev Module"); change them for yours.
+ * Example for an ESP32-S3 with a SIM7080G modem (board "ESP32S3 Dev Module"): set the pins
+ * below to match your board.
  * MIT No Attribution - copy freely.
  */
 #include <OpleLabsSDK.h>
